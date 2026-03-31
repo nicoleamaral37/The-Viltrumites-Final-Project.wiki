@@ -35,3 +35,5 @@ Setup mgmt01
 
 <img width="322" height="217" alt="{1394330C-5695-421E-9D91-07E7D8E97178}" src="https://github.com/user-attachments/assets/2ca34273-1757-45e5-81a7-366d6f36b626" />
 
+Domain Join mgmt01 to groupb.local:
+<img width="338" height="178" alt="image" src="https://github.com/user-attachments/assets/38c590e0-ebed-4340-894d-fead654af64a" />
