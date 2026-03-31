@@ -13,3 +13,10 @@
 ### Configure IPv4 properties:
 1. Should looks like:
 <img width="808" height="919" alt="image" src="https://github.com/user-attachments/assets/674718f7-dcb8-45e8-8fef-4e3d2435ee6a" />
+
+
+### Naviagte to pfsense and configure the fw gui
+
+## After configuring pfsense our Workstations weren't able to ping champlain.edu
+1. SO we **Enabled DNS Forwarding** via pfsense
+2. Services --> DNS Resolver --> Check the box for **Enable Forwarding Mode**
