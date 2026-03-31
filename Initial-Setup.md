@@ -22,3 +22,5 @@ Primary DNS Server 8.8.8.8
 -> step 4
 
 Gateway: 10.0.17.2
+
+Set admin pass.
