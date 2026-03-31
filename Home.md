@@ -11,4 +11,4 @@ Domain Name: groub.local
 ## Setup
 [[DC0x-groupb]]
 
-[[WKS0x-groupb]]
+[[ Workstation 2 ]]
