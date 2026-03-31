@@ -20,3 +20,7 @@
 ## After configuring pfsense our Workstations weren't able to ping champlain.edu
 1. SO we **Enabled DNS Forwarding** via pfsense
 2. Services --> DNS Resolver --> Check the box for **Enable Forwarding Mode**
+3. Successful Pings:
+<img width="1708" height="1277" alt="image" src="https://github.com/user-attachments/assets/61f4d8dd-7b46-47ea-8bc2-217872b395bf" />
+
+### 
