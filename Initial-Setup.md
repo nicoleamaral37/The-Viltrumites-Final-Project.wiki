@@ -6,3 +6,7 @@
 3. We're able to ping champlain and google via the shell:<img width="2880" height="1626" alt="image" src="https://github.com/user-attachments/assets/f4024dfb-34be-4254-bae7-4736353f99dc" />
 
 wk01 pass groupBsec265
+
+Setup networking for wks01
+
+<img width="378" height="476" alt="{D3701EA3-6066-403F-9FD0-49134962F0A0}" src="https://github.com/user-attachments/assets/7e874386-5dc5-4444-a4d3-48235941c1b0" />
