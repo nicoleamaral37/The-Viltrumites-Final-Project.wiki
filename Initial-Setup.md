@@ -31,7 +31,7 @@ Set admin pass.
 
 Can ping from wsk01 now.
 
-Setup 
-<img width="322" height="217" alt="{1394330C-5695-421E-9D91-07E7D8E97178}" src="https://github.com/user-attachments/assets/2ca34273-1757-45e5-81a7-366d6f36b626" />
+Setup mgmt01
+
 <img width="322" height="217" alt="{1394330C-5695-421E-9D91-07E7D8E97178}" src="https://github.com/user-attachments/assets/2ca34273-1757-45e5-81a7-366d6f36b626" />
 
