@@ -14,3 +14,11 @@ Setup networking for wks01
 Pfsense Setup:
 
 <img width="1005" height="632" alt="{29048404-7DCE-4862-B719-6DDD964081FD}" src="https://github.com/user-attachments/assets/a6b77aac-3b38-461a-b614-f23999ccf0eb" />
+
+hostname:fw01-GroupB
+Domain: GroupB.local
+Primary DNS Server 8.8.8.8
+
+-> step 4
+
+Gateway: 10.0.17.2
