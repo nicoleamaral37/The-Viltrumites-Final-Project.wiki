@@ -1,4 +1,3 @@
-Set up wan on firewall default gateway as 10.0.17.2
 
 ### Firewall Initial Setup:
 1. WAN -> vtnet0 -> default gateway 10.0.17.2
