@@ -24,3 +24,5 @@ Primary DNS Server 8.8.8.8
 Gateway: 10.0.17.2
 
 Set admin pass.
+
+<img width="979" height="423" alt="{674F3BD8-CF09-4FB1-9B21-73591FF38F0F}" src="https://github.com/user-attachments/assets/5668240b-2719-4433-a743-e010d5f29e8b" />
