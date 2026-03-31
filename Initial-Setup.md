@@ -30,3 +30,8 @@ Set admin pass.
 <img width="648" height="208" alt="{4ACE100C-98FD-4ECC-95AA-201729D544A9}" src="https://github.com/user-attachments/assets/9eaf3bca-ef40-4364-8b29-6a929adb38d1" />
 
 Can ping from wsk01 now.
+
+Setup 
+<img width="322" height="217" alt="{1394330C-5695-421E-9D91-07E7D8E97178}" src="https://github.com/user-attachments/assets/2ca34273-1757-45e5-81a7-366d6f36b626" />
+<img width="322" height="217" alt="{1394330C-5695-421E-9D91-07E7D8E97178}" src="https://github.com/user-attachments/assets/2ca34273-1757-45e5-81a7-366d6f36b626" />
+
