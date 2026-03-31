@@ -1,5 +1,9 @@
 Welcome to the The-Viltrumites-Final-Project wiki!
 
+Default Gateway: 172.16.1.2
+
+Domain Name: groub.local
+
 [[ Initial Setup ]]
 
 [[ RVTM ]]
