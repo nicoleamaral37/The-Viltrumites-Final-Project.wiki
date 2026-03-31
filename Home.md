@@ -8,5 +8,7 @@ Domain Name: groub.local
 
 [[ RVTM ]]
 
+## Setup
+[[DC0x-groupb]]
 
-[[DC-groupb]]
+[[WKS0x-groupb]]
