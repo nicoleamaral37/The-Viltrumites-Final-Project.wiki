@@ -37,3 +37,9 @@ Setup mgmt01
 
 Domain Join mgmt01 to groupb.local:
 <img width="338" height="178" alt="image" src="https://github.com/user-attachments/assets/38c590e0-ebed-4340-894d-fead654af64a" />
+
+Had to set forwarders manually on dc01:
+
+<img width="552" height="454" alt="image" src="https://github.com/user-attachments/assets/fcdb2fd9-a69e-49ae-b95f-2162d5ea3756" />
+
+
