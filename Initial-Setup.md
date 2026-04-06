@@ -58,3 +58,6 @@ Set DNS for DC01 and DC02 to point to themselves and eachother:
 
 <img width="542" height="280" alt="image" src="https://github.com/user-attachments/assets/37bf6f14-7e3c-49e1-b0dd-fb2b06ff49f1" />
 
+<img width="386" height="161" alt="image" src="https://github.com/user-attachments/assets/0e4bd34d-cf09-4298-af57-821632be545d" />
+
+
