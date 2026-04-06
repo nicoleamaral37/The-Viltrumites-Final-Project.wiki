@@ -42,4 +42,6 @@ Had to set forwarders manually on dc01:
 
 <img width="552" height="454" alt="image" src="https://github.com/user-attachments/assets/fcdb2fd9-a69e-49ae-b95f-2162d5ea3756" />
 
+Domain joined wsk01:
 
+<img width="308" height="135" alt="image" src="https://github.com/user-attachments/assets/cb0cacf9-0566-484d-8ec3-f7c03fef00e6" />
