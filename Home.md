@@ -14,7 +14,7 @@ Domain Name: groupb.local
 
 [[DC0x-groupb]]
 
-[[ Workstation 2 ]]
+[[WKS0x]]
 
 [[MGMT01]]
 
