@@ -47,3 +47,8 @@
 
 ## Util is successfully domain joined!
 
+### We noticed there were 2 IP Addresses
+1. This is how we fixed that:
+* Displays:
+<img width="1652" height="1046" alt="image" src="https://github.com/user-attachments/assets/5b65dd07-6037-4f1e-a812-7151012fd97f" />
+
