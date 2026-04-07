@@ -9,3 +9,7 @@ Installed dhcp
 sudo apt install isc-dhcp-server
 
 <img width="650" height="271" alt="{E0FD1EF5-6F3F-401D-A16E-77A1ADD12A7C}" src="https://github.com/user-attachments/assets/bb5dd04d-595c-4218-b182-60f68adc5c3f" />
+
+Updated to include failover:
+
+<img width="790" height="521" alt="{FF13A394-9916-4930-A1B8-00A9143C9A73}" src="https://github.com/user-attachments/assets/52b7cd7e-6677-4159-a2b0-5b3ea78556e9" />
