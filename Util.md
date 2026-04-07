@@ -7,7 +7,7 @@
 * sudo usermod -aG sudo groupb
 * sudo passwd root
 * sudo hostname set-hostname util (not necessary, but just for visuals)
-### Adding Util to Domain
+### Configuring Network Info
 1. Check ens
 * ls /sys/class/net
 2. Configure IP address via netplan
