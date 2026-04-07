@@ -47,3 +47,6 @@ Domain joined wsk01:
 
 <img width="308" height="135" alt="image" src="https://github.com/user-attachments/assets/cb0cacf9-0566-484d-8ec3-f7c03fef00e6" />
 
+
+Domain joined wks02:
+<img width="733" height="513" alt="image" src="https://github.com/user-attachments/assets/81544442-9fea-4d0a-9320-ce037f375fcc" />
