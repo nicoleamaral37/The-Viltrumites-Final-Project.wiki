@@ -31,6 +31,8 @@
 3. When prompted for credentials:
 * Username: groupb\Administrator
 * Password: groupBsec265
+4. ipconfig /all:
+<img width="884" height="572" alt="image" src="https://github.com/user-attachments/assets/288314a1-0e52-4f15-964b-b031fff2db97" />
 
 
 
