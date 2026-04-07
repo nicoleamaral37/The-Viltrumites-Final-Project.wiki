@@ -23,4 +23,14 @@
 3. Successful Pings:
 <img width="1708" height="1277" alt="image" src="https://github.com/user-attachments/assets/61f4d8dd-7b46-47ea-8bc2-217872b395bf" />
 
-### 
+### Joing wks02 to the domain
+1. Open Windows powershell as an Admin via groupB-loc account
+2. Do the following commands:
+* Set-DnsClientServerAddress -InterfaceAlias "Ethernet" -ServerAddresses "172.16.1.12"
+* Add-Computer -DomainName "groupb.local" -Credential (Get-Credential) -Restart
+3. When prompted for credentials:
+* Username: groupb\Administrator
+* Password: groupBsec265
+
+
+
