@@ -12,7 +12,7 @@ Domain Name: groupb.local
 
 [[ Initial Setup ]]
 
-[[DC0x-groupb]]
+[[DC0x]]
 
 [[WKS0x]]
 
