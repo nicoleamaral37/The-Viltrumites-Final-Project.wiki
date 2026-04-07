@@ -20,6 +20,12 @@ Domain Name: groupb.local
 
 [[MGMT02]]
 
+[[ Util ]]
+
+[[DHCP01]]
+
+[[DHCP02]]
+
 ## Network Diagram
 
 <img width="911" height="440" alt="sys265final" src="https://github.com/user-attachments/assets/8b3d1851-e64a-465d-86e8-82cd2c55285a" />
@@ -27,7 +33,5 @@ Domain Name: groupb.local
 
 ***
 
-[[ Util ]]
 
-[[DHCP01]]
 
