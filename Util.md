@@ -22,3 +22,28 @@
 5. Successful Network connection via Champlain.edu ping
 * Looks like: 
 <img width="1115" height="492" alt="image" src="https://github.com/user-attachments/assets/920507e8-8761-4c7c-b3fe-f75f0eca3864" />
+
+### Updates/Installs
+1. sudo apt-get update
+2. sudo apt install realmd
+
+### Check if it's Domain Joined
+1. Check if it's pointing to 172.16.1.12 or .13 for DNS
+* **cat /etc/resolv.conf**
+* Displayed the nameserver as 127.0.0.53
+2. **resolvectl status**
+* Displays:
+<img width="758" height="183" alt="image" src="https://github.com/user-attachments/assets/9ea57ed7-c1b0-40e5-a782-551041ddb916" />
+
+3. **realm list**
+* If nothing shows up then let's work on getting groupb.local to display
+* **sudo apt install realmd sssd sssd-tools adcli samba-common-bin -y**
+* **realm discover groupb.local**
+* **sudo realm join groupb.local -U Administrator**
+4. Verify Domain Join:
+* **realm list**
+* Displays: 
+<img width="583" height="334" alt="image" src="https://github.com/user-attachments/assets/ae3670ed-74dc-4e73-b255-16d9c6f10dfa" />
+
+## Util is successfully domain joined!
+
