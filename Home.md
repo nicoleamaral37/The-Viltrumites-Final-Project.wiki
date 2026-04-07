@@ -4,11 +4,14 @@ Default Gateway: 172.16.1.2
 
 Domain Name: groupb.local
 
-[[ Initial Setup ]]
+[[Milestone Videos]]
 
 [[ RVTM ]]
 
 ## Setup
+
+[[ Initial Setup ]]
+
 [[DC0x-groupb]]
 
 [[ Workstation 2 ]]
