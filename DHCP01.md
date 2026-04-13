@@ -6,6 +6,9 @@ https://oneuptime.com/blog/post/2026-01-15-setup-dhcp-server-ubuntu/view
 
 Installed dhcp
 
+<img width="511" height="56" alt="{1FA28778-56C1-4A98-B115-5EF24F197072}" src="https://github.com/user-attachments/assets/8cc0f48a-7f86-4ce3-a411-2647416042cb" />
+
+
 sudo apt install isc-dhcp-server
 
 <img width="650" height="271" alt="{E0FD1EF5-6F3F-401D-A16E-77A1ADD12A7C}" src="https://github.com/user-attachments/assets/bb5dd04d-595c-4218-b182-60f68adc5c3f" />
