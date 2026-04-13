@@ -2,7 +2,7 @@ Connect to network:
 
 <img width="1043" height="444" alt="image" src="https://github.com/user-attachments/assets/29cf7275-b37d-44b7-9c49-aae0e9a00c77" />
 
-Follow initial steps in [DHCP01](https://github.com/nicoleamaral37/The-Viltrumites-Final-Project/wiki/DHCP01)
+Follow initial steps in [DHCP01](https://github.com/nicoleamaral37/The-Viltrumites-Final-Project/wiki/DHCP01) when at dhcpd.conf file setup as failover.
 
 ***
 
