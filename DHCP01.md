@@ -26,7 +26,8 @@ restart/apply dhcp
 
 <img width="573" height="22" alt="{B0572B9D-178A-40C8-B15C-5EC9723FA768}" src="https://github.com/user-attachments/assets/574d168e-7df3-4d02-910b-1c7ffb06516e" />
 
-
-Updated to include failover:
+Update dhcpd.conf to include failover:
 
 <img width="790" height="521" alt="{FF13A394-9916-4930-A1B8-00A9143C9A73}" src="https://github.com/user-attachments/assets/52b7cd7e-6677-4159-a2b0-5b3ea78556e9" />
+
+Made dhcp01 as primary.
