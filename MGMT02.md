@@ -3,3 +3,8 @@
 
 
 <img width="930" height="236" alt="image" src="https://github.com/user-attachments/assets/b271f424-d6fa-44b8-b8cf-4f27b76f999a" />
+
+
+Create local admin, set hostname, set password
+<img width="425" height="223" alt="image" src="https://github.com/user-attachments/assets/97bbe23e-93c7-4118-968f-6a054697af58" />
+
