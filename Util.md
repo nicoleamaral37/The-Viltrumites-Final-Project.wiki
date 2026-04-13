@@ -12,7 +12,8 @@
 * ls /sys/class/net
 2. Configure IP address via netplan
 * sudo nano /etc/netplan/00-installer-config.yaml
-* Looks like: <img width="1680" height="621" alt="image" src="https://github.com/user-attachments/assets/b53f8c4e-16ca-45f0-9520-caf2cf8007cf" />
+* Looks like: <img width="1692" height="560" alt="image" src="https://github.com/user-attachments/assets/a6a7bb9f-7638-4505-8ef3-07b05de1c60b" />
+
 3. Clean **netplan apply**
 * Looks like:
 <img width="1144" height="111" alt="image" src="https://github.com/user-attachments/assets/915e5d35-6e6b-466c-b9d2-9df523de3752" />
