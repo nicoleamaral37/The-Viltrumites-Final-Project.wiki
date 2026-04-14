@@ -6,11 +6,13 @@
 
 
 Create local admin, set hostname, set password
+
 <img width="425" height="223" alt="image" src="https://github.com/user-attachments/assets/97bbe23e-93c7-4118-968f-6a054697af58" />
 
 ## Ansible
 
 Make Deployer Acc, no password
+
 <img width="579" height="127" alt="image" src="https://github.com/user-attachments/assets/0a66f939-7f79-472d-a09f-d16484836fe3" />
 
 
