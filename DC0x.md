@@ -15,3 +15,13 @@ Set DNS for DC01 and DC02 to point to themselves and eachother:
 I then had to go into all the windows machines and update the DNS settings to have both DNS servers as the primary and alternate.
 
 <img width="366" height="181" alt="image" src="https://github.com/user-attachments/assets/f10d5ebe-894d-4bb6-82a0-189478872b23" />
+
+DNS lookup zones:
+
+<img width="758" height="515" alt="{0CB24E34-4A4F-4E7B-83D4-7EE077792BF1}" src="https://github.com/user-attachments/assets/6c645222-8d1f-4d12-b79e-246bc493bc3b" />
+
+<img width="759" height="526" alt="{9B33FCF9-F5B4-46DB-B0C1-DCCE89E202DE}" src="https://github.com/user-attachments/assets/ea1130c7-7f8e-4f24-b7e3-ffb468d1bf82" />
+
+<img width="757" height="521" alt="{14DCC3C2-0B52-4C13-B571-E340433DED99}" src="https://github.com/user-attachments/assets/87def808-fb9a-4592-a596-9f4245d8f212" />
+
+
