@@ -12,3 +12,8 @@ Basic networking with IP of 172.16.1.14
 Had to set forwarders manually on dc01:
 
 <img width="552" height="454" alt="image" src="https://github.com/user-attachments/assets/7ae147cd-3755-43bc-8e6f-34f1162cefe8" />
+
+Installing and setting up SSH for ansible:
+
+<img width="761" height="225" alt="{728A6E1C-8FEE-48D8-8CBD-6B911228F4A0}" src="https://github.com/user-attachments/assets/33d8db93-7332-4a38-8342-2caa8c1796cc" />
+
