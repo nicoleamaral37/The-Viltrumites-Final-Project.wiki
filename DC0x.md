@@ -45,4 +45,7 @@ New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Wind
 New-NetFirewallRule -Name sshd -DisplayName 'OpenSSH Server (sshd)' -Enabled True -Direction Inbound -Protocol TCP -Action Allow -LocalPort 22
 ````
 
+## working
+<img width="346" height="163" alt="image" src="https://github.com/user-attachments/assets/d1937c5d-8bb7-4ee3-b434-139a74aa16b0" />
+
 
