@@ -15,7 +15,13 @@ Make Deployer Acc, no password
 
 <img width="579" height="127" alt="image" src="https://github.com/user-attachments/assets/0a66f939-7f79-472d-a09f-d16484836fe3" />
 
+
+Run ssh-copy-id deployer@172.16.1.x on every machine we will manage
+
+<img width="378" height="309" alt="image" src="https://github.com/user-attachments/assets/262b9011-57f4-4f69-aafb-ce4df7bf1dde" />
+
+<img width="744" height="581" alt="image" src="https://github.com/user-attachments/assets/a6e831b5-7157-49a6-bbae-15fd9b3189ce" />
+
 ### Disable SSH Root Login
 <img width="1105" height="708" alt="{EDEF5B37-ECED-451C-B58F-132EC1892619}" src="https://github.com/user-attachments/assets/75b2c702-30be-46bf-a649-cf8f35823680" />
-
 
