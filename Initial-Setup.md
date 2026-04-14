@@ -31,18 +31,6 @@ Set admin pass.
 
 Can ping from wsk01 now.
 
-Setup mgmt01
-
-<img width="322" height="217" alt="{1394330C-5695-421E-9D91-07E7D8E97178}" src="https://github.com/user-attachments/assets/2ca34273-1757-45e5-81a7-366d6f36b626" />
-
-Domain Join mgmt01 to groupb.local:
-
-<img width="338" height="178" alt="image" src="https://github.com/user-attachments/assets/38c590e0-ebed-4340-894d-fead654af64a" />
-
-Had to set forwarders manually on dc01:
-
-<img width="552" height="454" alt="image" src="https://github.com/user-attachments/assets/fcdb2fd9-a69e-49ae-b95f-2162d5ea3756" />
-
 Domain joined wsk01:
 
 <img width="308" height="135" alt="image" src="https://github.com/user-attachments/assets/cb0cacf9-0566-484d-8ec3-f7c03fef00e6" />
