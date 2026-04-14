@@ -24,4 +24,25 @@ DNS lookup zones:
 
 <img width="757" height="521" alt="{14DCC3C2-0B52-4C13-B571-E340433DED99}" src="https://github.com/user-attachments/assets/87def808-fb9a-4592-a596-9f4245d8f212" />
 
+## OpenSSH setup for Ansible
+
+````
+#check if installed
+Get-WindowsCapability -Online | Where-Object Name -like 'OpenSSH*'
+
+# Install
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+
+# Start and set startup
+Start-Service sshd
+Set-Service -Name sshd -StartupType 'Automatic'
+
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+
+## Set firewall rules
+New-NetFirewallRule -Name sshd -DisplayName 'OpenSSH Server (sshd)' -Enabled True -Direction Inbound -Protocol TCP -Action Allow -LocalPort 22
+````
+
 
