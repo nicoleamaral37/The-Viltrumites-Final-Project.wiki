@@ -51,15 +51,15 @@ New-NetFirewallRule -Name sshd -DisplayName 'OpenSSH Server (sshd)' -Enabled Tru
 
 ***
 ### Installing SSH via PowerShell on DC02
-1. Enter the terminal by inputting 15
-2. Check to see if OpenSSH is installed; if not install it:
+1. **Enter the terminal by inputting 15**
+2. **Check to see if OpenSSH is installed; if not install it:**
 * Looks like:
 <img width="1331" height="698" alt="image" src="https://github.com/user-attachments/assets/471ed470-e042-4fde-bcd2-fe0785090b95" />
 
-3. Start the Service
+3. **Start the Service**
 * Set-Service -Name sshd -StartupType 'Automatic'
 * Start-Service sshd
-4. Ensure OpenSSH installation and Set Powershell to be the Default Shell for SSH:
+4. **Ensure OpenSSH installation and Set Powershell to be the Default Shell for SSH:**
 * Looks like: <img width="1335" height="700" alt="image" src="https://github.com/user-attachments/assets/080f0f0c-4d8c-40de-9608-9a3094b30b17" />
 
 
