@@ -46,7 +46,7 @@ New-NetFirewallRule -Name sshd -DisplayName 'OpenSSH Server (sshd)' -Enabled Tru
 ````
 
 ## working
-<img width="346" height="163" alt="image" src="https://github.com/user-attachments/assets/d1937c5d-8bb7-4ee3-b434-139a74aa16b0" />
+<img width="741" height="291" alt="{66F183E9-CE9B-4C2B-81C5-F5C7FDDF9AE6}" src="https://github.com/user-attachments/assets/74aede52-0419-485f-9ac4-6c5f5db113d6" />
 
 
 ***
