@@ -17,3 +17,6 @@ Installing and setting up SSH for ansible:
 
 <img width="761" height="225" alt="{728A6E1C-8FEE-48D8-8CBD-6B911228F4A0}" src="https://github.com/user-attachments/assets/33d8db93-7332-4a38-8342-2caa8c1796cc" />
 
+<img width="973" height="320" alt="{C40FFAD9-7F52-40E5-97B5-E17C42E46B3B}" src="https://github.com/user-attachments/assets/dadb007d-818c-4fe2-9806-5ed86cd42d58" />
+
+
