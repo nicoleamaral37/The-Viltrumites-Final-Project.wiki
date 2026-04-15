@@ -26,6 +26,8 @@ Domain Name: groupb.local
 
 [[DHCP02]]
 
+[[DFS0x]]
+
 
 ## Network Diagram
 
