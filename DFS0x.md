@@ -9,3 +9,5 @@
 <img width="728" height="339" alt="image" src="https://github.com/user-attachments/assets/051fef75-516d-43ed-a2e6-2cb89925ab74" />
 
 ## Domain Join
+
+<img width="743" height="325" alt="image" src="https://github.com/user-attachments/assets/7d6ffb99-7f7b-483a-a5dc-460227bd0765" />
