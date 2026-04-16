@@ -28,7 +28,7 @@ Domain Name: groupb.local
 
 [[DFS0x]]
 
-[[Docker01-groupb]]
+[[Docker01]]
 
 ## Network Diagram
 
