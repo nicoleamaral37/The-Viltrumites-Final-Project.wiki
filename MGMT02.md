@@ -1,6 +1,14 @@
-[Ansible set-up- RVTM 3](#Ansible)
+## Table of Content / RVTM
+1. [MGMT02 box setup - RVTM 3](#Setup)
+2. [Ansible setup - RVTM 3](#Ansible)
+3. [Install Packages Playbook - RVTM 11/12](#Install-Packages-Playbook)
+4. [Create Local Linux User - RVTM 13](#Create-Local-Linux-User)
+5. [Create Windows Domain User - RVTM 14](#Create-Windows-Domain-User)
 
-[Install Packages Playbook- RVTM 11/12](##Install-Packages-Playbook)
+
+***
+
+# Setup
 
 <img width="960" height="435" alt="image" src="https://github.com/user-attachments/assets/9f98adb9-ae18-43f6-8d48-9816033b5268" />
 
@@ -29,14 +37,14 @@ Run ssh-copy-id deployer@172.16.1.x on every machine we will manage
 <img width="1105" height="708" alt="{EDEF5B37-ECED-451C-B58F-132EC1892619}" src="https://github.com/user-attachments/assets/75b2c702-30be-46bf-a649-cf8f35823680" />
 
 
-## Install Packages Playbook
+# Install Packages Playbook
 
 <img width="740" height="334" alt="image" src="https://github.com/user-attachments/assets/651244f1-f0ea-4089-bdc7-94b3c41b09eb" />
 
 ### Run Playbook
 <img width="1028" height="419" alt="image" src="https://github.com/user-attachments/assets/c51663bc-1805-4b1d-a6a9-e5504f492f29" />
 
-## Create Local Linux User
+# Create Local Linux User
 
 This playbook creates the local user "guest: on all linux machines, and the user must change their password on their initial login.
 
@@ -49,6 +57,9 @@ This playbook creates the local user "guest: on all linux machines, and the user
 ### Verify
 
 <img width="483" height="166" alt="image" src="https://github.com/user-attachments/assets/502df1c3-3226-45e9-a83e-0494732b49c1" />
+
+
+# Create Windows Domain User
 
 
 
