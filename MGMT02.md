@@ -1,4 +1,4 @@
-[Ansible set-up- RVTM 3](##Ansible)
+[Ansible set-up- RVTM 3](#Ansible)
 
 [Install Packages Playbook- RVTM 11/12](##Install-Packages-Playbook)
 
@@ -12,7 +12,7 @@ Create local admin, set hostname, set password
 
 <img width="425" height="223" alt="image" src="https://github.com/user-attachments/assets/97bbe23e-93c7-4118-968f-6a054697af58" />
 
-## Ansible
+# Ansible
 
 Make Deployer Acc, no password
 
