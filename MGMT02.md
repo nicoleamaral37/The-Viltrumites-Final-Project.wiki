@@ -43,4 +43,9 @@ This playbook creates the local user "guest: on all linux machines, and the user
 ### Run Playbook
 <img width="956" height="469" alt="image" src="https://github.com/user-attachments/assets/879ef824-fac3-49db-a073-ec47b7622c76" />
 
+### Verify
+
+<img width="483" height="166" alt="image" src="https://github.com/user-attachments/assets/502df1c3-3226-45e9-a83e-0494732b49c1" />
+
+
 
