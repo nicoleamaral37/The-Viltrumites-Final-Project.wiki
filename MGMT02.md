@@ -39,6 +39,7 @@ Run ssh-copy-id deployer@172.16.1.x on every machine we will manage
 
 # Install Packages Playbook
 
+### Make Playbook
 <img width="740" height="334" alt="image" src="https://github.com/user-attachments/assets/651244f1-f0ea-4089-bdc7-94b3c41b09eb" />
 
 ### Run Playbook
@@ -48,6 +49,7 @@ Run ssh-copy-id deployer@172.16.1.x on every machine we will manage
 
 This playbook creates the local user "guest: on all linux machines, and the user must change their password on their initial login.
 
+### Make Playbook
 <img width="773" height="326" alt="image" src="https://github.com/user-attachments/assets/3cb34037-e69b-40df-8bcb-ff5690a9ea24" />
 
 
@@ -66,11 +68,14 @@ This playbook creates the local user "guest: on all linux machines, and the user
 ansible-galaxy collection install microsoft.ad
 ````
 
+### Make Playbook
+<img width="778" height="201" alt="image" src="https://github.com/user-attachments/assets/fef6a4ba-a4a3-42b6-986c-23c9147dceb7" />
+
+
 ### Run Playbook
 <img width="931" height="219" alt="image" src="https://github.com/user-attachments/assets/576c3002-6f94-473b-a901-a1b72bfcaf9e" />
 
 ### Verify
-
 <img width="708" height="249" alt="image" src="https://github.com/user-attachments/assets/47b0c713-3d47-4200-977c-b75f3b7ad8f2" />
 
 
