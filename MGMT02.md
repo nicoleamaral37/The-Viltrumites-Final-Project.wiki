@@ -61,5 +61,20 @@ This playbook creates the local user "guest: on all linux machines, and the user
 
 # Create Windows Domain User
 
+````
+# Make Sure collection is installed
+ansible-galaxy collection install microsoft.ad
+````
+
+### Run Playbook
+<img width="931" height="219" alt="image" src="https://github.com/user-attachments/assets/576c3002-6f94-473b-a901-a1b72bfcaf9e" />
+
+### Verify
+
+<img width="708" height="249" alt="image" src="https://github.com/user-attachments/assets/47b0c713-3d47-4200-977c-b75f3b7ad8f2" />
+
+
+
+
 
 
