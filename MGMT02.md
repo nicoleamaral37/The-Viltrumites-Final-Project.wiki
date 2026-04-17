@@ -25,3 +25,8 @@ Run ssh-copy-id deployer@172.16.1.x on every machine we will manage
 ### Disable SSH Root Login
 <img width="1105" height="708" alt="{EDEF5B37-ECED-451C-B58F-132EC1892619}" src="https://github.com/user-attachments/assets/75b2c702-30be-46bf-a649-cf8f35823680" />
 
+
+## Install Packages Playbook
+
+<img width="740" height="334" alt="image" src="https://github.com/user-attachments/assets/651244f1-f0ea-4089-bdc7-94b3c41b09eb" />
+
