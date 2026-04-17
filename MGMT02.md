@@ -33,4 +33,14 @@ Run ssh-copy-id deployer@172.16.1.x on every machine we will manage
 ### Run Playbook
 <img width="1028" height="419" alt="image" src="https://github.com/user-attachments/assets/c51663bc-1805-4b1d-a6a9-e5504f492f29" />
 
+## Create Local Linux User
+
+This playbook creates the local user "guest: on all linux machines, and the user must change their password on their initial login.
+
+<img width="773" height="326" alt="image" src="https://github.com/user-attachments/assets/3cb34037-e69b-40df-8bcb-ff5690a9ea24" />
+
+
+### Run Playbook
+<img width="956" height="469" alt="image" src="https://github.com/user-attachments/assets/879ef824-fac3-49db-a073-ec47b7622c76" />
+
 
