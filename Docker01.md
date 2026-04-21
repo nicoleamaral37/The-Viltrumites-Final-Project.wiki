@@ -16,3 +16,7 @@ sudo usermod -aG sudo groupb
 ````
 sudo netplan apply
 ````
+
+````
+sudo apt update && sudo apt upgrade -y
+````
