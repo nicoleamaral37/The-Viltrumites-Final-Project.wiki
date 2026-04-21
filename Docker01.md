@@ -53,4 +53,8 @@ sudo systemctl status docker
 ````
 <img width="1277" height="479" alt="image" src="https://github.com/user-attachments/assets/a55fd443-bc9a-4ffe-ac89-3b1902bf8c9e" />
 
+## Test Docker
+````
+sudo docker run hello-world
+````
 
