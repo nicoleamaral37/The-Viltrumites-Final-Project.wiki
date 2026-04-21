@@ -67,3 +67,10 @@ cd ~/wikijs
 nano docker-compose.yml
 ````
 <img width="524" height="335" alt="image" src="https://github.com/user-attachments/assets/da1409b9-5016-4f47-a83c-1287820cc6b4" />
+
+Check to make sure yml file is correct:
+
+````
+sudo docker compose config
+````
+<img width="1279" height="558" alt="image" src="https://github.com/user-attachments/assets/97e12ff3-3468-4da0-bd1b-e14e4b2599a6" />
