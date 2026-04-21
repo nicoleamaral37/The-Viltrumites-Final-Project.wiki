@@ -22,3 +22,4 @@ sudo netplan apply
 ````
 sudo apt update && sudo apt upgrade -y
 ````
+<img width="696" height="45" alt="image" src="https://github.com/user-attachments/assets/97f2362a-d960-4516-abec-d80dd1f66cf4" />
