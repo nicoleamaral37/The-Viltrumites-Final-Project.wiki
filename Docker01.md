@@ -38,3 +38,7 @@ sudo install -m 0755 -d /etc/apt/keyrings
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
 sudo chmod a+r /etc/apt/keyrings/docker.gpg
 ````
+<img width="1275" height="62" alt="image" src="https://github.com/user-attachments/assets/74ed32b5-d054-41df-a0f9-1ddc2451cadc" />
+
+````
+
