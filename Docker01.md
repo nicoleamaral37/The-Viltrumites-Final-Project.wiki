@@ -57,4 +57,10 @@ sudo systemctl status docker
 ````
 sudo docker run hello-world
 ````
+<img width="1115" height="581" alt="image" src="https://github.com/user-attachments/assets/135df17a-b199-48b9-b2e7-b028a7fdced3" />
 
+## Install Wiki.js
+
+````
+mkdir ~/wikijs
+````
