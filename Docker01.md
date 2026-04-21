@@ -46,5 +46,10 @@ sudo chmod a+r /etc/apt/keyrings/docker.gpg
 sudo apt update
 ````
 <img width="873" height="244" alt="image" src="https://github.com/user-attachments/assets/1f940d48-ec5e-4dba-8c7d-95b7974d5fd4" />
+````
+sudo apt install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+sudo systemctl status docker
+````
+<img width="1277" height="479" alt="image" src="https://github.com/user-attachments/assets/a55fd443-bc9a-4ffe-ac89-3b1902bf8c9e" />
 
 
