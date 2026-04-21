@@ -23,3 +23,16 @@ sudo netplan apply
 sudo apt update && sudo apt upgrade -y
 ````
 <img width="696" height="45" alt="image" src="https://github.com/user-attachments/assets/97f2362a-d960-4516-abec-d80dd1f66cf4" />
+
+````
+sudo apt install -y ca-certificates curl gnupg
+````
+<img width="833" height="226" alt="image" src="https://github.com/user-attachments/assets/5bed7a04-593e-45a6-8b90-98bc36127685" />
+
+````
+sudo install -m 0755 -d /etc/apt/keyrings
+````
+<img width="690" height="26" alt="image" src="https://github.com/user-attachments/assets/49e04a21-7728-4636-a7ce-ecd4144fd269" />
+
+````
+
