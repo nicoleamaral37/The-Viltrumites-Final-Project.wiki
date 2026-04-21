@@ -86,3 +86,10 @@ sudo docker compose up -d
 
 <img width="773" height="766" alt="image" src="https://github.com/user-attachments/assets/eb386680-4ecd-4bf0-8c84-7f94dafe535a" />
 
+Create home page
+
+<img width="1266" height="685" alt="image" src="https://github.com/user-attachments/assets/ef4a0b29-5653-4caa-8a8f-74b019ec26a1" />
+
+Home page:
+
+<img width="1570" height="889" alt="image" src="https://github.com/user-attachments/assets/8db91394-6068-4efe-9394-b6412d575019" />
