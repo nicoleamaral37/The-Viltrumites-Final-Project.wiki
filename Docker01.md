@@ -63,4 +63,6 @@ sudo docker run hello-world
 
 ````
 mkdir ~/wikijs
+cd ~/wikijs
+nano docker-compose.yml
 ````
