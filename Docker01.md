@@ -81,3 +81,9 @@ Deploy docker compose:
 sudo docker compose up -d
 ````
 <img width="1279" height="145" alt="image" src="https://github.com/user-attachments/assets/9124c099-d58a-41f5-91a8-89d5fffbff99" />
+
+## Wiki.js setup
+
+<img width="770" height="613" alt="image" src="https://github.com/user-attachments/assets/5f9ef60e-ca99-464b-8c92-4eccce472cbd" />
+
+
