@@ -42,3 +42,9 @@ sudo chmod a+r /etc/apt/keyrings/docker.gpg
 
 <img width="1602" height="44" alt="image" src="https://github.com/user-attachments/assets/1a61b4b2-2395-4357-9d89-32db54cc9230" />
 
+````
+sudo apt update
+````
+<img width="873" height="244" alt="image" src="https://github.com/user-attachments/assets/1f940d48-ec5e-4dba-8c7d-95b7974d5fd4" />
+
+
