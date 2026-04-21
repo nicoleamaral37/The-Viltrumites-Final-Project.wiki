@@ -84,6 +84,5 @@ sudo docker compose up -d
 
 ## Wiki.js setup
 
-<img width="770" height="613" alt="image" src="https://github.com/user-attachments/assets/5f9ef60e-ca99-464b-8c92-4eccce472cbd" />
-
+<img width="773" height="766" alt="image" src="https://github.com/user-attachments/assets/eb386680-4ecd-4bf0-8c84-7f94dafe535a" />
 
