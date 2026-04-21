@@ -40,5 +40,5 @@ sudo chmod a+r /etc/apt/keyrings/docker.gpg
 ````
 <img width="1275" height="62" alt="image" src="https://github.com/user-attachments/assets/74ed32b5-d054-41df-a0f9-1ddc2451cadc" />
 
-````
+<img width="1602" height="44" alt="image" src="https://github.com/user-attachments/assets/1a61b4b2-2395-4357-9d89-32db54cc9230" />
 
