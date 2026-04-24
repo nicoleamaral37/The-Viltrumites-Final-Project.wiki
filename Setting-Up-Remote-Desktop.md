@@ -9,7 +9,6 @@
 1. <img width="833" height="587" alt="image" src="https://github.com/user-attachments/assets/9f81a932-d626-4326-b67c-e61862585c4c" />
 2. Edit the GPO
 3. Navigate to and **enable** Allow users to connect remotely by using Remote Desktop Services:
-* Computer Configuration \ Policies \ Administrative Templates \ Windows Components \ Remote Desktop Services \ Remote Desktop Session Host \ Connections
 * Looks like: <img width="758" height="703" alt="image" src="https://github.com/user-attachments/assets/a136c8c9-63f5-4429-a5bd-514a26bdd2e1" />
 
 * Full screen: 
@@ -17,7 +16,6 @@
 
 4. Navigate to and **Disable** Require user authentication for remote connections by using Network Level Authentication:
 
-* Computer Configuration \ Administrative Templates \ Windows Components \ Remote Desktop Services \ Remote Desktop Session Host \ Security
 
 * Looks like:<img width="761" height="420" alt="image" src="https://github.com/user-attachments/assets/dee6cf98-6242-4354-969b-2af63fe31bb7" />
 5. Navigate to and **Enable** Require use of specific security layer for remote (RDP) connections:
@@ -28,20 +26,18 @@
 
 ### Opening the Firewall for Remote Desktop
 1. Edit the Inbound Firewall rules:
-* Computer Configuration \ Policies \ Windows Settings \ Security Settings \ Windows Defender Firewall with Advanced Security \ Windows Defender Firewall with Advanced Security \ Inbound Rules
+
 * <img width="892" height="708" alt="image" src="https://github.com/user-attachments/assets/1d08389d-c59e-4800-9451-ad7531efbf8f" />
 
-* Right-click \ New Rule \ Predefined: Remote Desktop \ Check all rules \ Allow the connection
+
 * <img width="790" height="772" alt="image" src="https://github.com/user-attachments/assets/bca32314-1bc9-4e7e-8fa2-f12633a12b31" />
 * <img width="791" height="641" alt="image" src="https://github.com/user-attachments/assets/86029f08-5e00-4fca-a90e-7026ea97c5ef" />
 
 ### Allow Remote Desktop user rights
-1. Navigate to:
-* Computer Configuration \ Policies \ Windows Settings \ Security Settings \ Local Policies \ User Rights Assignment \ Allow log on through Remote Desktop Services
-\ Add User or Group
-* Add the GPO I made earlier
+1. Navigate to: Allow log on through Remote Desktop Services \ Add User or Group
+* Add the GPO I made earlier and Domain Admins
 * Looks like:
-<img width="461" height="561" alt="image" src="https://github.com/user-attachments/assets/fd3da4c4-f7b1-41e7-9951-4f00a7eec382" />
+<img width="461" height="559" alt="image" src="https://github.com/user-attachments/assets/b4eda360-53d7-4e7f-ab12-500ab276d91d" />
 
 ### Updating wks01 and wks02
 1. Force update on both Workstations via PowerShell:
