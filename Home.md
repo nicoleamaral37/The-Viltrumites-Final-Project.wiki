@@ -32,7 +32,10 @@ Domain Name: groupb.local
 
 [[Linux-Admins]]
 
+[[Setting Up Remote Desktop]]
+
 [[Corporate (Goku) Wallpaper]]
+
 
 ## Network Diagram
 
