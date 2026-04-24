@@ -36,7 +36,7 @@ Domain Name: groupb.local
 
 [[Corporate (Goku) Wallpaper]]
 
-[[Profile and Home Directories to DFS Share]]
+[[Profiles and Shares on DFS]]
 
 ## Network Diagram
 
