@@ -41,7 +41,10 @@
 
 ### Updating wks01 and wks02
 1. Force update on both Workstations via PowerShell:
-* gpupdate /force
+````
+gpupdate /force
+````
+
 2. Wks01: <img width="575" height="307" alt="image" src="https://github.com/user-attachments/assets/1d27cf93-ecc5-4c65-8547-1e3e97b995f2" />
 3. Wks02: <img width="530" height="232" alt="image" src="https://github.com/user-attachments/assets/3eefc929-a56b-461f-8728-98a4ef742328" />
 
