@@ -40,7 +40,7 @@ Run ssh-copy-id deployer@172.16.1.x on every machine we will manage
 # Install Packages Playbook
 
 ### Make Playbook
-<img width="740" height="334" alt="image" src="https://github.com/user-attachments/assets/651244f1-f0ea-4089-bdc7-94b3c41b09eb" />
+<img width="269" height="278" alt="image" src="https://github.com/user-attachments/assets/53dbaae6-cb95-4271-8b0c-1afa65fc20b8" />
 
 ### Run Playbook
 <img width="1028" height="419" alt="image" src="https://github.com/user-attachments/assets/c51663bc-1805-4b1d-a6a9-e5504f492f29" />
